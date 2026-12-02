@@ -40,7 +40,7 @@ Python-Video-Tools/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/Python-Video-Tools.git
+[git clone https://github.com/kerinpatel/video_tools.git]
 ```
 
 **2. Navigate to the project directory**
